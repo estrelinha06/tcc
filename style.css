@@ -1,0 +1,17 @@
+body{
+    background-color: #0047b5;
+}
+
+#caixa1 {
+  position: absolute;
+  top: 600px;
+  left: 800px;
+
+}
+
+#imagemsenai2 {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+
+}
