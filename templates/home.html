@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Almoxarifado SENAI</title>
+<link rel="icon" type="image/x-icon" href="static/icone (2).ico">
+<style>
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background-color:#f4f4f4;
+}
+
+header{
+    background-color:#004080;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+ 
+
+nav{
+    background-color:#0066cc;
+    padding:10px;
+    text-align:center
+    
+}
+
+nav a{ 
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+
+.container{ //muda os quadrados
+    width:90%;
+    margin:auto;
+    margin-top:20px;
+}
+
+.cards{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    flex:1;
+    min-width:200px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 5px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+.card h2{
+    color:#004080;
+}
+
+.tabela{
+    background:white;
+    margin-top:30px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 5px rgba(0,0,0,0.2);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background-color:#004080;
+    color:white;
+}
+
+th, td{
+    padding:10px;
+    border:1px solid #ddd;
+    text-align:center;
+}
+
+
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Sistema de Almoxarifado</h1>
+    <p>Projeto SENAI</p>
+</header>
+
+<nav>
+    <a href="#">Início</a>
+    <a href="#">cadastro</a>
+    <a href="#">cadastro de item</a>
+</nav>
+
+<div class="container">
+
+    <div class="cards">
+
+        <div class="card">
+            <h2>120</h2>
+            <p>Produtos Cadastrados</p>
+        </div>
+
+        <div class="card">
+            <h2>850</h2>
+            <p>Itens em Estoque</p>
+        </div>
+
+       
+
+    </div>
+
+    <div class="tabela">
+
+        <h2>Últimos Produtos</h2>
+
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Produto</th>
+                <th>Quantidade</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>Parafuso</td>
+                <td>200</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Porca</td>
+                <td>150</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Arruela</td>
+                <td>300</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</div>
+
+
+
+</body>
+</html>
