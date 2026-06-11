@@ -1,0 +1,65 @@
+body{
+    background-color: #0047b5;
+     style="background: url('imagemsenai1.png')
+}
+
+#caixa1 {
+  color: #0047b5;
+  position: absolute;
+  top: 265px;
+  left: 1385px;
+  background-color: #C4C2C2;
+  padding: 80px;
+  border-radius:12px;
+  border-color: #C4C2C2;
+  font-weight: bolder;
+}
+
+#imagemsenai3 {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+
+}
+
+#usuario {
+border-radius:8px;
+height: 25px;
+border-color: #C4C2C2;
+border-width: 0px;
+width: 160px;
+}
+ 
+#senha {
+border-radius:8px;
+height: 25px;
+border-color: #C4C2C2;
+border-width: 0px;
+}
+ 
+#botao {
+  background-color: #f58427;
+  height: 35px;
+  width: 75px;
+  color: #0047b5;
+   border-radius:5px;
+   position: relative;
+   left: 45px;
+   border-width: 0px;
+   border-color: #f58427;
+   font-weight: bolder;
+   font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+#labelusuario{
+  font-size: 20px;
+}
+
+#labelsenha{
+  font-size: 20px;
+}
+
+#caixaalmoxarifado{
+  background-color: #f58427;
+  color: #0047b5;
+}

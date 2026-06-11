@@ -1,0 +1,52 @@
+body{
+    margin: 0px;
+}
+
+#caixanavbar{
+    margin-left: 250px;
+    margin-top: 30px;
+}
+
+#caixatabela{
+    background-color: #f58427;
+    margin-top: 30px;
+    padding: 0px;
+    position: relative;
+    top: 15px;''
+}
+
+
+#titulotabela{
+    color: #0047b5;
+    font-size: 28px;
+    font-weight: bold;
+    width: 20px;
+}
+
+#cabecalhoprodutos{
+    display: flex;
+    justify-content: space-around;
+    background-color: #0047b5;
+    color: white;
+    padding: 15px;
+    margin-top: 15px;
+    font-weight: bold;
+    width: 2000px;
+    left: 0px;
+}
+
+#linha1,
+#linha2,
+#linha3{
+    display: flex;
+    justify-content: space-around;
+    padding: 12px;
+    border-bottom: 1px solid #cccccc;
+    background-color: white;
+}
+
+#logo_senai{
+    position: absolute;
+    left: 0px;
+    top: 0px;
+}
