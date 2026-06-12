@@ -3,8 +3,14 @@ body{
 }
 
 #caixanavbar{
-    margin-left: 250px;
+    margin-left: 300px;
     margin-top: 30px;
+    width: 2000px;
+    height: 45px;
+    margin-top: 0px;
+    font-weight: 𝙼𝚘𝚗𝚘𝚜𝚙𝚊𝚌𝚎;
+    background-color: #0047b5;
+    color: #ffffff;
 }
 
 #caixatabela{
@@ -12,7 +18,7 @@ body{
     margin-top: 30px;
     padding: 0px;
     position: relative;
-    top: 15px;''
+    top: 15px;
 }
 
 
@@ -49,4 +55,15 @@ body{
     position: absolute;
     left: 0px;
     top: 0px;
+    width: 300px;
+}
+
+#container{
+    padding: 20px;
+
+}
+
+.bg-body-tertiary {
+    --bs-bg-opacity: 1;
+    background-color: hwb(248 4% 16%) !important;
 }
